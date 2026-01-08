@@ -1,0 +1,7 @@
+.pipeline-ui-container {
+  width: 100%;
+  height: calc(100vh - 220px);
+  min-height: 600px;
+  background: #f7fafc;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
